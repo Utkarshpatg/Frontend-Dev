@@ -1,0 +1,37 @@
+{
+  "students": [
+    {
+      "id": "f201",
+      "name": "Rudra",
+      "email": "h@alds",
+      "section": "Section A",
+      "enrollmentDate": "2025-11-12"
+    }
+  ],
+  "sections": [
+    {
+      "id": "a0df",
+      "name": "F",
+      "description": "Best Section",
+      "totalStudent": "72"
+    }
+  ],
+  "results": [
+    {
+      "name": "Rudra",
+      "subject": "English",
+      "marks": "20",
+      "grade": "D",
+      "examdate": "2025-11-28",
+      "id": "b5a8"
+    },
+    {
+      "id": "58d7",
+      "name": "Rohan",
+      "subject": "English",
+      "marks": "95",
+      "grade": "A+",
+      "examdate": "2025-11-27"
+    }
+  ]
+}
